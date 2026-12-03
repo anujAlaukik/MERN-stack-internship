@@ -27,14 +27,14 @@
     align-items: center;
     margin-top: 0.5rem;
 }
-input{
+.input{
     width: 80%;
     border: none;
     outline: none;
     padding: 1%;
     border-radius: 45px;
 }
-label{
+.label{
     width: 20%;
     align-items: end;
 }
