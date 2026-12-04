@@ -12,11 +12,12 @@
             <form class="log-form">
             <h1 class="heading">Login</h1>
             <div>
-                <input class="in" type="text" class="" placeholder="email">
+                <input class="in" id="userEmail" type="text" placeholder="email" autocomplete="username" >
             </div>
             <div>
-                <input class="in" type="password" placeholder="password">
+                <input class="in" id="userPass" type="password" placeholder="password" autocomplete="current-password">
             </div>
+            <div style="text-align: center;" id="loginMessage"></div>
             <button class="login-btn">Login</button>
             <a href="#" id="createAcc-link">Create Account</a>
         </form>
@@ -25,22 +26,23 @@
             <form class="reg-form">
             <div class="box">
                 <label class="label" for="name">Enter Full Name</label>
-                <input type="text" class="input" id="name">
+                <input type="text" class="input" id="name" autocomplete="username">
             </div>
             <div class="box">
                 <label class="label" for="email">Enter Email</label>
-                <input type="email" class="input" id="email">
+                <input type="email" class="input" id="enterEmail" autocomplete="username">
             </div>
             <div class="box">
                 <label class="label" for="pass">Create Password</label>
-                <input type="password" class="input" id="pass">
+                <input type="password" class="input" id="pass" autocomplete="new-password">
             </div>
             <div class="box">
                 <label class="label" for="confirm-pass">Confirm Password</label>
-                <input type="password" class="input" id="confirm-pass">
+                <input type="password" class="input" id="confirm-pass" autocomplete="new-password">
             </div>
+            <div style="text-align: center;" id="pAlert"></div>
             <div class="submit-box">
-                <button id="submit-btn">Create Account</button>
+                <button type="submit" id="submit-btn">Create Account</button>
                 <a href="#" id="login-link" >alredy have account ?</a>
             </div>
         </form>
