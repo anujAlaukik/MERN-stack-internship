@@ -51,7 +51,7 @@ loginBtn.addEventListener('click',()=>{
     const userEmailValue = userEmail.value.trim();
     const userPassValue = userPass.value;
     loginMessage.innerHTML = ""
-    if(emailPattern.test(userEmailValue) && userPassValue >= 6){
+    if(emailPattern.test(userEmailValue) && userPassValue.length >= 6){
         const p = document.createElement("p");
         p.textContent = "Valid user"
         loginMessage.appendChild(p)
@@ -63,4 +63,7 @@ loginBtn.addEventListener('click',()=>{
         loginMessage.appendChild(p)
         loginMessage.style.color = "red";
     }
+    console.log("email : ",userEmailValue);
+    console.log("password : ",userPassValue);
+    
 })
