@@ -1,0 +1,270 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #fff;
+}
+
+.home {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+}
+
+.left-side {
+    width: 20%;
+    min-height: 100vh;
+    background-color: #1e293b;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem 1rem;
+}
+
+.nav-link a {
+    text-decoration: none;
+}
+
+.right-side {
+    width: 80%;
+    min-height: 100vh;
+    background-color: #3d4e69;
+}
+
+.right-box {
+    padding: 1.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.welcome-section h1 {
+    text-align: center;
+}
+
+.task-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.statics-container {
+    padding: 2rem;
+    gap: 1rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.task-count {
+    background-color: rgb(94, 126, 126);
+    min-height: 8rem;
+    border-radius: 20px;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+#add-task {
+    align-self: center;
+    width: 10rem;
+    min-height: 2.5rem;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#add-task:hover {
+    background-color: #dbeafe;
+}
+
+.task-box {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 1rem 2rem;
+    gap: 1rem;
+}
+
+.task {
+    min-height: 12rem;
+    background-color: #1e293b;
+    border-radius: 20px;
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    overflow-wrap: anywhere;
+}
+
+.task-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.task-heading {
+    font-size: 1.2rem;
+}
+
+.task-des {
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+
+.task-status {
+    font-weight: bold;
+    color: #fbbf24;
+}
+
+.task-status.completed {
+    color: #4ade80;
+}
+
+.task-actions {
+    display: flex;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.task-actions button {
+    padding: 0.5rem 0.7rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.complete-btn {
+    background-color: #15803d;
+}
+
+.delete-task {
+    background-color: #dc2626;
+}
+
+.empty-message {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #cbd5e1;
+    padding: 2rem;
+}
+
+/* Add Task Modal */
+
+.add-task-ui {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    z-index: 1000;
+}
+
+.box-container {
+    width: 400px;
+    max-width: 100%;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.box-container h2,
+.box-container label {
+    color: #1e293b;
+}
+
+.box-container input,
+.box-container textarea {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    color: #1e293b;
+    width: 100%;
+    font: inherit;
+}
+
+.box-container input::placeholder,
+.box-container textarea::placeholder {
+    color: #94a3b8;
+}
+
+.box-container textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.save-task {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.save-task button {
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #fff;
+}
+
+#cancel-task {
+    background-color: #64748b;
+}
+
+#save-task {
+    background-color: #15803d;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .statics-container,
+    .task-box {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .home {
+        flex-direction: column;
+    }
+
+    .left-side {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .sidebar {
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .right-side {
+        width: 100%;
+    }
+
+    .statics-container,
+    .task-box {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+    }
+
+    .task-count {
+        min-height: 5rem;
+    }
+}
